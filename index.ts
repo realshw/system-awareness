@@ -10,7 +10,6 @@ type Prepare = () => Guidelines | undefined | Promise<Guidelines | undefined>;
 async function detectAll(ctx: ExtensionContext): Promise<Guidelines> {
   const checks: Prepare[] = [
     () => systemGuidelines(),
-    () => ["Ask the user before reading git commit history or Pi session transcripts."],
     () => scratchGuidelines(ctx),
     () => tmuxGuidelines(ctx),
     () => dateGuidelines(),
