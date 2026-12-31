@@ -29,10 +29,7 @@ export async function scratchGuidelines(
       continue;
     }
 
-    return [
-      `Use ${candidate} for temporary scratch files.`,
-      `Ask the user before reading existing scratch files.`,
-    ];
+    return [`Use ${candidate} for temporary scratch files. Ask the user before reading existing scratch files.`];
   }
 
   return [];
