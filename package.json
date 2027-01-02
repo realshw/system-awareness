@@ -2,7 +2,7 @@
   "name": "system-awareness",
   "version": "0.1.0",
   "type": "module",
-  "description": "Date, OS, privilege, tmux, scratch-space, and privacy guidelines for Pi",
+  "description": "Date, OS, privilege, and scratch-space guidelines for Pi",
   "keywords": [
     "pi-package"
   ],
@@ -16,8 +16,7 @@
     ]
   },
   "files": [
-    "*.ts",
-    "*.sh"
+    "*.ts"
   ],
   "scripts": {
     "typecheck": "tsc --noEmit"
